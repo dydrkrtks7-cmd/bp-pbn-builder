@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://pbn-builder.xyz/sitemap.xml
-Sitemap: https://pbn-builder.xyz/sitemap-pages.xml
 Sitemap: https://pbn-builder.xyz/sitemap-index.xml
+
+Sitemap: https://pbn-builder.xyz/sitemap-pages.xml
